@@ -1,0 +1,10 @@
+{
+  "name": "Resolvedor de Cubo Mágico 3x3",
+  "description": "Um aplicativo para identificar e resolver cubos mágicos a partir de fotos.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
